@@ -1,0 +1,17 @@
+data,produto,categoria,quantidade,preco_unitario,vendedor,regiao
+2026-01-05,Notebook,Informatica,2,3500.00,Ana,Sudeste
+2026-01-10,Mouse,Informatica,5,150.00,Carlos,Sul
+2026-01-15,Cadeira Gamer,Moveis,1,1200.00,Ana,Sudeste
+2026-01-20,Teclado,Informatica,3,300.00,Marcos,Nordeste
+2026-02-02,Monitor,Informatica,2,1800.00,Carlos,Sul
+2026-02-10,Notebook,Informatica,1,3500.00,Marcos,Nordeste
+2026-02-14,Mesa,Moveis,2,900.00,Ana,Sudeste
+2026-02-20,Headset,Informatica,4,250.00,Carlos,Sul
+2026-03-05,Cadeira Gamer,Moveis,3,1200.00,Marcos,Nordeste
+2026-03-10,Mouse,Informatica,8,150.00,Ana,Sudeste
+2026-03-15,Notebook,Informatica,3,3500.00,Carlos,Sul
+2026-03-22,Teclado,Informatica,5,300.00,Marcos,Nordeste
+2026-04-01,Monitor,Informatica,3,1800.00,Ana,Sudeste
+2026-04-08,Mesa,Moveis,1,900.00,Carlos,Sul
+2026-04-15,Headset,Informatica,6,250.00,Marcos,Nordeste
+2026-04-20,Notebook,Informatica,2,3500.00,Ana,Sudeste
